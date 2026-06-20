@@ -1,0 +1,255 @@
+.page {
+  padding: 3rem 1.5rem;
+  background-color: #0b0c10;
+  color: #c5c6c7;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  font-weight: 900;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.highlight {
+  color: #00f3ff;
+  text-shadow: 0 0 15px rgba(0, 243, 255, 0.5);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  background-color: #1f2833;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.sectionGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sectionTitle {
+  color: #ffffff;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(69, 162, 158, 0.3);
+  padding-bottom: 0.75rem;
+  margin: 0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.fullWidth {
+  grid-column: span 2;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.input {
+  padding: 0.75rem 1rem;
+  background-color: #0b0c10;
+  border: 1px solid #45a29e;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  border-color: #00f3ff;
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+
+/* Summary Section */
+.summary {
+  background-color: #1f2833;
+  padding: 2rem;
+  border-radius: 8px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.summaryTitle {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.summaryList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.summaryList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.summaryList::-webkit-scrollbar-track {
+  background: #0b0c10;
+  border-radius: 4px;
+}
+
+.summaryList::-webkit-scrollbar-thumb {
+  background: #45a29e;
+  border-radius: 4px;
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.itemName {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.itemQty {
+  font-size: 0.85rem;
+  color: #45a29e;
+}
+
+.itemPrice {
+  color: #00f3ff;
+  font-weight: 700;
+}
+
+.divider {
+  height: 1px;
+  background-color: #45a29e;
+  margin: 1.5rem 0;
+  opacity: 0.3;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.submitBtn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: #00f3ff;
+  color: #0b0c10;
+  padding: 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(0, 243, 255, 0.6), inset 0 0 10px rgba(0, 243, 255, 0.2);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.returnLink {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 1.5rem;
+  color: #00f3ff;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.returnLink:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+  
+  .summary {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .fullWidth {
+    grid-column: span 1;
+  }
+  
+  .formSection {
+    padding: 1.5rem;
+  }
+}

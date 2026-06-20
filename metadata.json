@@ -1,0 +1,8 @@
+{
+  "name": "Game Flow",
+  "description": "A frontend React application utilizing React Router and Context API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
