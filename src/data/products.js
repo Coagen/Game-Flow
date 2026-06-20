@@ -8,7 +8,7 @@ export const products = [
     oldPrice: 79.99,
     rating: 4.9,
     stock: 25,
-    image: "https://images.unsplash.com/photo-1605901309584-818e25960b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Spider-Man%202.jpg",
     description: "Swing through the expanded Marvel's New York with Peter Parker and Miles Morales. Experience incredible web-swinging mechanics and battle the iconic villain Venom."
   },
   {
@@ -20,7 +20,7 @@ export const products = [
     oldPrice: 69.99,
     rating: 5.0,
     stock: 12,
-    image: "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/God%20of%20War.jpg",
     description: "Join Kratos and Atreus on a mythic journey for answers before Ragnarök arrives. Journey through all Nine Realms in this stunning epic."
   },
   {
@@ -44,7 +44,7 @@ export const products = [
     oldPrice: 49.99,
     rating: 4.8,
     stock: 100,
-    image: "https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/GTA%20V.jpg",
     description: "Experience the award-winning world of Los Santos and Blaine County like never before with stunning visual upgrades and lightning-fast loading."
   },
   {
@@ -56,7 +56,7 @@ export const products = [
     oldPrice: null,
     rating: 4.9,
     stock: 30,
-    image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Black%20Myth%20Wokong.jpg",
     description: "An action RPG rooted in Chinese mythology. Set out as the Destined One to uncover the obscured truth beneath the veil of a glorious legend."
   },
   {
@@ -68,7 +68,7 @@ export const products = [
     oldPrice: null,
     rating: 4.5,
     stock: 45,
-    image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Call%20of%20Duty.webp",
     description: "Drop into the latest blockbuster Call of Duty experience. Features a thrilling new campaign, robust multiplayer, and the next evolution of Zombies."
   },
   {
@@ -92,7 +92,7 @@ export const products = [
     oldPrice: 59.99,
     rating: 5.0,
     stock: 60,
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Read%20Dead%20Redemption%202.webp",
     description: "America, 1899. Arthur Morgan and the Van der Linde gang are outlaws on the run. An epic tale of life in America at the dawn of the modern age."
   },
   {
@@ -104,7 +104,7 @@ export const products = [
     oldPrice: 39.99,
     rating: 4.9,
     stock: 40,
-    image: "https://images.unsplash.com/photo-1582269438753-2bd134372fe5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/The%20Last%20of%20Us.webp",
     description: "In a ravaged civilization, where infected and hardened survivors run rampant, Joel is hired to smuggle 14-year-old Ellie out of an oppressive military quarantine zone."
   },
   {
@@ -116,7 +116,7 @@ export const products = [
     oldPrice: 29.99,
     rating: 4.8,
     stock: 22,
-    image: "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Horizon%20Zero%20Dawn.jpg",
     description: "Experience Aloy's legendary quest to unravel the mysteries of a future Earth ruled by Machines. Use devastating tactical attacks against your prey."
   },
   {
@@ -128,7 +128,7 @@ export const products = [
     oldPrice: 29.99,
     rating: 4.8,
     stock: 18,
-    image: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Uncharted%204.jpg",
     description: "Several years after his last adventure, retired fortune hunter, Nathan Drake, is forced back into the world of thieves in this incredible globe-trotting journey."
   },
   {
@@ -152,7 +152,7 @@ export const products = [
     oldPrice: 39.99,
     rating: 4.7,
     stock: 35,
-    image: "https://images.unsplash.com/photo-1616805164223-289569ce4599?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Resident%20Evil%204.webp",
     description: "Survival is just the beginning. Six years have passed since the biological disaster in Raccoon City. Leon S. Kennedy is sent to rescue the president's kidnapped daughter."
   },
   {
@@ -164,7 +164,7 @@ export const products = [
     oldPrice: 49.99,
     rating: 4.6,
     stock: 25,
-    image: "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    image: "/images/Mortal%20Kombat%2011.jpg",
     description: "The all new Custom Character Variations give you unprecedented control to customize the fighters and make them your own."
   },
   {
